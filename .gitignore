@@ -1,0 +1,34 @@
+# Compiled Object files & Executables
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.so
+*.dll
+*.dylib
+
+# Build & temporary directories
+build/
+bin/
+obj/
+Debug/
+Release/
+
+# Dependency files
+*.d
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime / local test logs
+*.log
